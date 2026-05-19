@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Balapan Motor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="game-header">
+      <h1>Game Balapan Motor</h1>
+      <p>Mainkan dengan tombol panah di komputer atau tombol sentuh di HP.</p>
+      <div class="score-board">
+        <span>Skor: </span><strong id="score">0</strong>
+      </div>
+    </header>
+
+    <main class="game-area">
+      <canvas id="gameCanvas"></canvas>
+      <div class="controls">
+        <button id="leftButton" class="control-btn">◀</button>
+        <button id="rightButton" class="control-btn">▶</button>
+      </div>
+      <div id="message" class="message">Tekan mulai untuk bermain.</div>
+    </main>
+
+    <footer class="game-footer">
+      <button id="startButton" class="start-btn">Mulai Game</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

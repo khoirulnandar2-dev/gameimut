@@ -1,0 +1,120 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0c2746;
+  color: #f7fafc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  background: linear-gradient(180deg, #0e4d55 0%, #1f8a6b 50%, #86d2c0 100%);
+}
+
+.game-shell {
+  width: min(100%, 980px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.game-header,
+.game-footer {
+  padding: 18px 22px;
+}
+
+.game-header h1 {
+  font-size: clamp(1.6rem, 2.5vw, 2.25rem);
+  margin-bottom: 10px;
+}
+
+.game-header p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.score-board {
+  margin-top: 12px;
+  font-size: 1rem;
+}
+
+.game-area {
+  position: relative;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.16), transparent 45%),
+    linear-gradient(180deg, rgba(43, 189, 134, 0.18), rgba(11, 56, 68, 0.36));
+}
+
+#gameCanvas {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  padding: 16px 0 24px;
+}
+
+.control-btn,
+.start-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 15px 24px;
+  font-size: 1.2rem;
+  color: #ffffff;
+  background: rgba(0, 0, 0, 0.38);
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.control-btn:active,
+.start-btn:active {
+  transform: scale(0.97);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.message {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: #eff8ff;
+  text-align: center;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: rgba(4, 25, 38, 0.72);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.24);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.game-footer {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 24px;
+}
+
+@media (max-width: 640px) {
+  .control-btn,
+  .start-btn {
+    width: 120px;
+  }
+
+  .message {
+    width: calc(100% - 40px);
+  }
+}
